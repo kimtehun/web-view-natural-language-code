@@ -1,4 +1,5 @@
 # 🌐 Web-View Natural Language Code (가칭: 홈페이지형 자연어 코드 뷰)
+🌐 **Language:** [한국어 (Korean)](README.md) | [English](README_EN.md)
 > **"수만 줄의 코드라도 한 편의 잘 정돈된 논문처럼 읽히고, 웹사이트처럼 탐색하며, 누구나 쉽게 고칠 수 있어야 한다."**
 
 * **최초 제안자 (Original Proposer):** 김태훈
