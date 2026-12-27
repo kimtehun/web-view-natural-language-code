@@ -51,18 +51,18 @@ Below is an example of how traditional data processing logic is represented in t
   - Apple #2: Price 300 KRW, Condition Good
   - Apple #3: Price 400 KRW, Condition Bruised
   
-[Detail Page 2: Home > Inventory & Checkout System > Remove Damaged Items & Adjust Prices]
+### [Detail Page 2: Home > Inventory & Checkout System > Remove Damaged Items & Adjust Prices]
 1. Remove any item from [Apple Box] where Condition is 'Bruised'.
 2. Change the price of Apple #1 in [Apple Box] to 500 KRW.
 3. Group the remaining items and define them as [Valid Apple List].
 
 
-4. Expected Impact & Use Cases
+## 4. Expected Impact & Use Cases
 
-• Seamless Collaboration Between Non-Developers and Engineers: The code itself serves as both the product specification and the manual, enabling planners, designers, and everyday users to directly read and modify logic.
-• Synergy with the AI Era: By using Structured Natural Language with strict rules as an intermediate representation, both humans and AI can design, verify, and maintain complex systems without ambiguity.
+- Seamless Collaboration Between Non-Developers and Engineers: The code itself serves as both the product specification and the manual, enabling planners, designers, and everyday users to directly read and modify logic.
+- Synergy with the AI Era: By using Structured Natural Language with strict rules as an intermediate representation, both humans and AI can design, verify, and maintain complex systems without ambiguity.
 
-5. Open Proposal & License
+## 5. Open Proposal & License
 
 This document serves as the initial Request for Comments (RFC) for the Web-View Natural Language Code paradigm.
 We welcome developers, product designers, and researchers worldwide to build prototypes (editors, languages, IDE plugins) and expand upon this concept.
