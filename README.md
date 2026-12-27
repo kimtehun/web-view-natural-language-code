@@ -1,7 +1,7 @@
 # 🌐 Web-View Natural Language Code (가칭: 홈페이지형 자연어 코드 뷰)
 > **"수만 줄의 코드라도 한 편의 잘 정돈된 논문처럼 읽히고, 웹사이트처럼 탐색하며, 누구나 쉽게 고칠 수 있어야 한다."**
 
-* **최초 제안자 (Original Proposer):** kimtehun
+* **최초 제안자 (Original Proposer):** 김태훈
 * **최초 공개일 (First Published):** 2026년 12월 27일
 * **라이선스 (License):** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
@@ -73,4 +73,4 @@
 본 아이디어 및 문서의 내용은 Creative Commons Attribution 4.0 International (CC BY 4.0) 라이선스에 따라 자유롭게 복제, 배포, 수정, 상업적 이용 및 2차 저작물(소프트웨어 구현 등) 제작이 가능합니다.
 
 단, 활용 시에는 반드시 아래와 같이 최초 제안자(원작자)를 명시해 주시기 바랍니다.
-"본 프로젝트/개념은 kimtehun이(가) 최초 제안한 '홈페이지형 자연어 코드 뷰(Web-View Natural Language Code)' 아이디어를 기반으로 합니다."
+"본 프로젝트/개념은 김태훈 이(가) 최초 제안한 '홈페이지형 자연어 코드 뷰(Web-View Natural Language Code)' 아이디어를 기반으로 합니다."
